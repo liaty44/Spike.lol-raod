@@ -2,8 +2,8 @@ const mineflayer = require('mineflayer');
 const axios = require('axios');
 
 // ================= CONFIGURATION (YAHAN APNI DETAILS DAAL DE) =================
-const SERVER_HOST = "craftysmpseason2.pixelforge.gg"; // Tera server IP ya domain
-const SERVER_PORT = 26148; // Port number (agar alag ho toh change kar liyo)
+const SERVER_HOST = "ecostaticmc.pixelforge.gg"; // Tera server IP ya domain
+const SERVER_PORT = 26571; // Port number (agar alag ho toh change kar liyo)
 const BASE_USERNAME = "VoidyMite"; // Bot ka base name
 const WEBHOOK_URL = "https://discord.com/api/webhooks/1577028882580766780/0waWAoOYnjNebHehDF1jb0YGCcOLKJJ7czUup1iap5z5u6GAhRHk1CTTjxdR66uci1UK"; // Discord webhook (optional)
 const SPAM_MESSAGE = "Voidy & Mite On TOP! This Server Raid by Voidy Gang"; // Tera spam message
