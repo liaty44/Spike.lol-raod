@@ -2,12 +2,12 @@ const mineflayer = require('mineflayer');
 const axios = require('axios');
 
 // ================= CONFIGURATION (YAHAN APNI DETAILS DAAL DE) =================
-const SERVER_HOST = "india-02.pingless.org"; // Tera server IP ya domain
-const SERVER_PORT = 25859; // Port number (agar alag ho toh change kar liyo)
-const BASE_USERNAME = "SpikeBot"; // Bot ka base name
-const WEBHOOK_URL = "https://discord.com/api/webhooks/1568652937394389053/0zx6dOuA68vr9X-q9ZNid0CXqm7SL55BTSnVMkw4OstMNnKMwktiuWqZ-sepoIysKITA"; // Discord webhook (optional)
-const SPAM_MESSAGE = "Spike.lol On TOP! This Server Raid by spike.lol best tools join https://discord.gg/pT8RGGvtZg"; // Tera spam message
-const TOTAL_BOTS = 4;
+const SERVER_HOST = "craftysmpseason2.pixelforge.gg"; // Tera server IP ya domain
+const SERVER_PORT = 26148; // Port number (agar alag ho toh change kar liyo)
+const BASE_USERNAME = "VoidyMite"; // Bot ka base name
+const WEBHOOK_URL = "https://discord.com/api/webhooks/1577028882580766780/0waWAoOYnjNebHehDF1jb0YGCcOLKJJ7czUup1iap5z5u6GAhRHk1CTTjxdR66uci1UK"; // Discord webhook (optional)
+const SPAM_MESSAGE = "Voidy & Mite On TOP! This Server Raid by Voidy Gang"; // Tera spam message
+const TOTAL_BOTS = 240;
 const JOIN_DELAY_MS = 6500; // Har 6.5s mein ek bot join karega
 const SPAM_INTERVAL_MS = 4500; // Har 4.5s mein spam
 // ==============================================================================
