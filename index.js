@@ -12,11 +12,19 @@ const JOIN_DELAY_MS = 6500; // Har 6.5s mein ek bot join karega
 const SPAM_INTERVAL_MS = 4500; // Har 4.5s mein spam
 // ==============================================================================
 
+const express = require('express');
+
+const app = express();
 const PORT = process.env.PORT || 10000;
 
-app.listen(PORT, '0.0.0.0', () => {
-  console.log(`Web server running on ${PORT}`);
+app.get('/', (req, res) => {
+  res.send('Service is running!');
 });
+
+app.listen(PORT, '0.0.0.0', () => {
+  console.log(`Web server running on port ${PORT}`);
+});
+
 
 let isSleepingMode = false;
 
