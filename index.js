@@ -12,6 +12,12 @@ const JOIN_DELAY_MS = 6500; // Har 6.5s mein ek bot join karega
 const SPAM_INTERVAL_MS = 4500; // Har 4.5s mein spam
 // ==============================================================================
 
+const PORT = process.env.PORT || 10000;
+
+app.listen(PORT, '0.0.0.0', () => {
+  console.log(`Web server running on ${PORT}`);
+});
+
 let isSleepingMode = false;
 
 function sendWebhook(message) {
