@@ -7,7 +7,7 @@ const SERVER_PORT = 26571; // Port number (agar alag ho toh change kar liyo)
 const BASE_USERNAME = "VoidyMite"; // Bot ka base name
 const WEBHOOK_URL = "https://discord.com/api/webhooks/1577028882580766780/0waWAoOYnjNebHehDF1jb0YGCcOLKJJ7czUup1iap5z5u6GAhRHk1CTTjxdR66uci1UK"; // Discord webhook (optional)
 const SPAM_MESSAGE = "Voidy & Mite On TOP! This Server Raid by Voidy Gang"; // Tera spam message
-const TOTAL_BOTS = 240;
+const TOTAL_BOTS = 10;
 const JOIN_DELAY_MS = 6500; // Har 6.5s mein ek bot join karega
 const SPAM_INTERVAL_MS = 4500; // Har 4.5s mein spam
 // ==============================================================================
